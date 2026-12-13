@@ -1,6 +1,6 @@
 ---
 import Icon from "../ui/Icon.astro";
-import Messenger from "../ui/Messenger.astro";
+import MessengerPair from "../ui/MessengerPair.astro";
 import { hasText, lines, tr } from "../../lib/i18n.ts";
 import type { Lang } from "../../lib/i18n.ts";
 import type { SiteContent } from "../../content/schema.ts";
@@ -9,10 +9,9 @@ interface Props {
   lang: Lang;
   id: string;
   content: SiteContent["faq"];
-  messenger: "telegram" | "whatsapp";
 }
 
-const { lang, id, content, messenger } = Astro.props;
+const { lang, id, content } = Astro.props;
 ---
 
 {
@@ -24,7 +23,7 @@ const { lang, id, content, messenger } = Astro.props;
             <p class="t-overline">{tr(content.overline, lang)}</p>
             <h2 class="t-h1" id={`${id}-title`} set:html={lines(content.title, lang)} />
             {hasText(content.subtitle) && <p class="t-body-m c-secondary">{tr(content.subtitle, lang)}</p>}
-            <Messenger platform={messenger} />
+            <MessengerPair inlineFromTablet />
           </div>
           <div class="faq__list">
             {content.items.map((item, i) => (
