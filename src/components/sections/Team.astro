@@ -17,6 +17,8 @@ interface Props {
 const { lang } = Astro.props;
 const { team, ui } = getContent();
 const members = team.members.map((m, i) => ({ ...m, image: getImage(m.photo), dialog: `lawyer-${i + 1}`, full: paragraphs(m.bioFull, lang) }));
+const solo = members.length === 1;
+const withDialog = solo ? [] : members.filter((m) => m.full.length > 0);
 ---
 
 {
@@ -24,12 +26,12 @@ const members = team.members.map((m, i) => ({ ...m, image: getImage(m.photo), di
     <section class="section" id="team" aria-labelledby="team-title">
       <div class="container">
         <SectionTitle id="team-title" lang={lang} head={team} />
-        <Carousel id="team-list" count={members.length} cols={{ tablet: 2, desktop: 3 }} label={tr(team.title, lang)}>
+        <Carousel id="team-list" count={members.length} cols={solo ? { tablet: 1, desktop: 1 } : { tablet: 2, desktop: 3 }} label={tr(team.title, lang)} class={solo ? "team-solo" : undefined}>
           {members.map((m) => (
-            <li class="lawyer glass card">
+            <li class:list={["lawyer glass card", solo && "lawyer--solo"]}>
               <div class="lawyer__photo">
                 {m.image ? (
-                  <Picture src={m.image} alt={tr(m.name, lang)} widths={[320, 480, 720]} sizes="(min-width: 1280px) 364px, (min-width: 900px) 30vw, (min-width: 600px) 45vw, 300px" formats={["avif", "webp"]} loading="lazy" />
+                  <Picture src={m.image} alt={tr(m.name, lang)} widths={[320, 480, 720]} sizes={solo ? "(min-width: 1280px) 460px, (min-width: 600px) 40vw, 100vw" : "(min-width: 1280px) 364px, (min-width: 900px) 30vw, (min-width: 600px) 45vw, 300px"} formats={["avif", "webp"]} loading="lazy" />
                 ) : (
                   <span class="lawyer__placeholder">
                     <Icon name="users" size={44} />
@@ -39,9 +41,13 @@ const members = team.members.map((m, i) => ({ ...m, image: getImage(m.photo), di
               </div>
               <div class="lawyer__text">
                 <p class="t-overline">{tr(m.role, lang)}</p>
-                <h3 class="t-h4">{tr(m.name, lang)}</h3>
-                <p class="t-body-s t-pre c-secondary">{tr(m.bio, lang)}</p>
-                {m.full.length > 0 && (
+                <h3 class:list={[solo ? "t-h3" : "t-h4"]}>{tr(m.name, lang)}</h3>
+                {solo && m.full.length > 0 ? (
+                  m.full.map((p) => <p class="t-body-m t-pre c-secondary">{p}</p>)
+                ) : (
+                  <p class="t-body-s t-pre c-secondary">{tr(m.bio, lang)}</p>
+                )}
+                {!solo && m.full.length > 0 && (
                   <Btn variant="ghost" size="s" class="lawyer__more" data-dialog-open={m.dialog} aria-haspopup="dialog">
                     {tr(ui.buttons.more, lang)}
                   </Btn>
@@ -52,9 +58,7 @@ const members = team.members.map((m, i) => ({ ...m, image: getImage(m.photo), di
         </Carousel>
       </div>
 
-      {members
-        .filter((m) => m.full.length > 0)
-        .map((m) => (
+      {withDialog.map((m) => (
           <Dialog id={m.dialog} closeLabel={tr(ui.buttons.close, lang)} bodyClass="bio">
             <div class="bio-head" slot="head">
               <p class="t-overline">{tr(m.role, lang)}</p>
@@ -117,6 +121,14 @@ const members = team.members.map((m, i) => ({ ...m, image: getImage(m.photo), di
     margin-top: 4px;
   }
 
+  .section :global(.team-solo) {
+    grid-auto-columns: 100%;
+  }
+
+  .lawyer--solo .lawyer__text {
+    gap: 12px;
+  }
+
   .bio-head {
     flex: 1;
     display: flex;
@@ -147,6 +159,18 @@ const members = team.members.map((m, i) => ({ ...m, image: getImage(m.photo), di
       padding-inline: 18px;
     }
 
+    .lawyer--solo {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      align-items: start;
+      gap: 32px;
+      padding: 12px 32px 12px 12px;
+    }
+
+    .lawyer--solo .lawyer__text {
+      padding: 20px 0;
+    }
+
     .section :global(.bio) {
       display: block;
     }
@@ -159,6 +183,18 @@ const members = team.members.map((m, i) => ({ ...m, image: getImage(m.photo), di
 
     .section :global(.bio p + p) {
       margin-top: 14px;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .lawyer--solo {
+      grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
+      gap: 48px;
+      padding: 16px 48px 16px 16px;
+    }
+
+    .lawyer--solo .lawyer__text {
+      padding-top: 28px;
     }
   }
 </style>

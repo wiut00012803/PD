@@ -8,13 +8,14 @@ interface Props {
   cols: { tablet: number; desktop: number };
   label: string;
   moreLabel?: string;
+  class?: string;
 }
 
-const { id, count, visible = count, cols, label, moreLabel } = Astro.props;
+const { id, count, visible = count, cols, label, moreLabel, class: className } = Astro.props;
 const hasMore = count > visible && Boolean(moreLabel);
 ---
 
-<ul class="carousel" id={id} data-carousel aria-label={label} style={`--cols-tablet:${cols.tablet};--cols-desktop:${cols.desktop}`}>
+<ul class:list={["carousel", className]} id={id} data-carousel aria-label={label} style={`--cols-tablet:${cols.tablet};--cols-desktop:${cols.desktop}`}>
   <slot />
 </ul>
 {

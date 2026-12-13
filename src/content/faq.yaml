@@ -13,42 +13,58 @@ subtitle:
   en: Didn’t find the answer? Message us — we’ll reply personally.
 items:
   - question:
-      ru: Сколько стоит консультация?
-      uz: Maslahat qancha turadi?
-      en: How much does a consultation cost?
+      ru: По каким направлениям вы работаете?
+      uz: Qaysi yoʻnalishlarda ishlaysiz?
+      en: What areas of law do you cover?
     answer:
-      ru: Первая онлайн-консультация бесплатна. Стоимость дальнейшей работы зависит от сложности дела и согласуется до подписания договора — без скрытых платежей.
-      uz: Birinchi onlayn maslahat bepul. Keyingi ish narxi ishning murakkabligiga bogʻliq va shartnoma imzolanishidan oldin kelishiladi — yashirin toʻlovlarsiz.
-      en: The first online consultation is free. The fee for further work depends on the complexity of the case and is agreed before signing the contract, with no hidden charges.
+      ru: Адвокатское бюро Pravoe Delo оказывает юридическую помощь по ключевым отраслям права — уголовным, гражданским, хозяйственным (экономическим) и административным делам. Мы представляем интересы как физических лиц, так и бизнеса — от защиты по сложным уголовным и должностным делам до сопровождения корпоративных споров, взыскания задолженности и обжалования действий государственных органов.
+      uz: Pravoe Delo advokatlik byurosi huquqning asosiy sohalari — jinoyat, fuqarolik, xoʻjalik (iqtisodiy) va maʼmuriy ishlar boʻyicha yuridik yordam koʻrsatadi. Biz jismoniy shaxslarning ham, biznesning ham manfaatlarini himoya qilamiz — murakkab jinoyat va mansabga oid ishlar boʻyicha himoyadan tortib korporativ nizolarni kuzatib borish, qarzlarni undirish va davlat organlari harakatlari ustidan shikoyat qilishgacha.
+      en: Pravoe Delo provides legal assistance in the key areas of law — criminal, civil, commercial (economic) and administrative cases. We represent both individuals and businesses, from defence in complex criminal and official-misconduct cases to corporate disputes, debt recovery and challenges to the actions of government authorities.
   - question:
-      ru: Есть ли гарантия результата?
-      uz: Natijaga kafolat bormi?
-      en: Do you guarantee the outcome?
+      ru: Гарантируете ли вы 100% выигрыш дела или конкретный результат?
+      uz: Ishni 100% yutishni yoki aniq natijani kafolatlaysizmi?
+      en: Do you guarantee a 100% win or a specific outcome?
     answer:
-      ru: "Гарантировать исход дела не вправе ни один адвокат — это запрещают правила адвокатской этики. Мы гарантируем другое: честную оценку шансов до начала работы, прозрачные условия и полную отдачу на каждом этапе."
-      uz: "Hech bir advokat ish natijasini kafolatlashga haqli emas — buni advokatlik odob-axloqi qoidalari taqiqlaydi. Biz boshqa narsani kafolatlaymiz: ish boshlanishidan oldin imkoniyatlarni halol baholash, shaffof shartlar va har bir bosqichda toʻliq fidoyilik."
-      en: No advocate may guarantee the outcome of a case — the rules of professional ethics forbid it. What we do guarantee is an honest assessment of your chances before we start, transparent terms and full commitment at every stage.
+      ru: Ни один добросовестный адвокат не может давать стопроцентных гарантий исхода дела в суде или на следствии — результат зависит от множества процессуальных и фактических обстоятельств. Вместо пустых обещаний мы даём честную правовую оценку перспектив, называем сильные и слабые стороны позиции и выстраиваем продуманную стратегию защиты на каждом этапе.
+      uz: Hech bir vijdonli advokat sud yoki tergov natijasiga yuz foiz kafolat bera olmaydi — natija koʻplab protsessual va faktik holatlarga bogʻliq. Quruq vaʼdalar oʻrniga biz istiqbollarga halol huquqiy baho beramiz, pozitsiyaning kuchli va zaif tomonlarini aytamiz hamda har bir bosqichda puxta oʻylangan himoya strategiyasini tuzamiz.
+      en: No conscientious lawyer can give a one-hundred-percent guarantee of how a court case or an investigation will end — the outcome depends on many procedural and factual circumstances. Instead of empty promises, we give you an honest legal assessment of your prospects, name the strengths and weaknesses of your position and build a well-thought-out defence strategy at every stage.
   - question:
-      ru: Как быстро вы ответите на заявку?
-      uz: Murojaatga qanchalik tez javob berasiz?
-      en: How quickly will you reply?
+      ru: Как выстраивается работа и из чего складывается стоимость услуг адвоката?
+      uz: Ish qanday tashkil etiladi va advokat xizmatlari narxi nimalarga bogʻliq?
+      en: How does the work proceed and how is the fee determined?
     answer:
-      ru: "В течение 24 часов, в рабочие дни обычно за 2–3 часа. Срочные вопросы — например, задержание или обыск — пишите в Telegram или звоните: адвокат выедет как можно быстрее."
-      uz: "24 soat ichida, ish kunlari odatda 2–3 soatda. Shoshilinch holatlarda — masalan, ushlash yoki tintuvda — Telegramga yozing yoki qoʻngʻiroq qiling: advokat imkon qadar tez yetib boradi."
-      en: Within 24 hours, usually within 2–3 hours on working days. For urgent matters such as an arrest or a search, message us on Telegram or call — an advocate will come as quickly as possible.
+      ru: Стоимость зависит от сложности дела, объёма материалов, количества инстанций и срочности подключения. После первичного изучения ситуации мы предлагаем прозрачный формат работы (разовая консультация, ведение конкретного этапа или полное сопровождение дела) и фиксируем условия в соглашении. Оплата может быть выстроена поэтапно или с учётом специфики проекта.
+      uz: Narx ishning murakkabligi, materiallar hajmi, instansiyalar soni va qanchalik tez ishga kirishish kerakligiga bogʻliq. Vaziyatni dastlabki oʻrganib chiqqach, shaffof ish formatini taklif qilamiz (bir martalik maslahat, muayyan bosqichni yuritish yoki ishni toʻliq kuzatib borish) va shartlarni kelishuvda qayd etamiz. Toʻlov bosqichma-bosqich yoki ish xususiyatlarini hisobga olgan holda belgilanishi mumkin.
+      en: The fee depends on the complexity of the case, the volume of materials, the number of court instances and how urgently we need to step in. After an initial review of the situation, we propose a transparent format (a one-off consultation, handling a specific stage or full support throughout the case) and set out the terms in an agreement. Payment can be made in stages or structured around the specifics of the matter.
   - question:
-      ru: Можно ли работать удалённо, из другого города?
-      uz: Boshqa shahardan masofaviy ishlash mumkinmi?
-      en: Can we work remotely from another city?
+      ru: Какие документы нужно подготовить к первой консультации?
+      uz: Birinchi maslahatga qanday hujjatlarni tayyorlash kerak?
+      en: What documents should I bring to the first consultation?
     answer:
-      ru: Да. Консультации проводим по телефону, в Telegram, WhatsApp или по видеосвязи, документы принимаем в электронном виде. В суд и государственные органы адвокат приходит лично.
-      uz: Ha. Maslahatlarni telefon, Telegram, WhatsApp yoki video aloqa orqali oʻtkazamiz, hujjatlarni elektron shaklda qabul qilamiz. Sud va davlat organlariga advokat shaxsan boradi.
-      en: Yes. We consult by phone, Telegram, WhatsApp or video call and accept documents electronically. The advocate attends court and government agencies in person.
+      ru: Возьмите с собой все бумаги, которые относятся к ситуации, — договоры, переписку, акты, уведомления, протоколы, постановления, решения судов или акты проверок, даже если вам кажется, что какая-то деталь несущественна. Если документов пока нет или ситуация только назревает, достаточно кратко изложить хронологию событий и ключевые даты.
+      uz: Vaziyatga aloqador barcha qogʻozlarni olib keling — shartnomalar, yozishmalar, dalolatnomalar, bildirishnomalar, bayonnomalar, qarorlar, sud hujjatlari yoki tekshiruv dalolatnomalari, hatto biror tafsilot ahamiyatsizdek tuyulsa ham. Agar hujjatlar hali boʻlmasa yoki vaziyat endi yetilayotgan boʻlsa, voqealar xronologiyasi va asosiy sanalarni qisqacha bayon qilish kifoya.
+      en: Bring every paper that relates to your situation — contracts, correspondence, statements, notices, official records, rulings, court decisions or inspection reports — even if some detail seems unimportant to you. If you have no documents yet or the situation is only just developing, a brief timeline of events and key dates is enough.
   - question:
-      ru: Как вы защищаете конфиденциальность?
-      uz: Maxfiylikni qanday himoya qilasiz?
-      en: How do you protect confidentiality?
+      ru: Соблюдается ли конфиденциальность при обращении к вам?
+      uz: Sizga murojaat qilganda maxfiylik saqlanadimi?
+      en: Is my information kept confidential?
     answer:
-      ru: Всё, что вы рассказываете адвокату, составляет адвокатскую тайну и защищено законом. Мы не передаём данные третьим лицам и не публикуем имена клиентов — даже в кейсах.
-      uz: Advokatga aytganlaringizning barchasi advokatlik siri hisoblanadi va qonun bilan himoyalangan. Maʼlumotlarni uchinchi shaxslarga bermaymiz va mijozlar ismlarini eʼlon qilmaymiz — hatto keyslarda ham.
-      en: Everything you tell your advocate is protected by attorney–client privilege under the law. We never share your details with third parties or publish client names, not even in case studies.
+      ru: Да, безусловно. Адвокатская тайна охраняется законом — все сведения, переданные вами на консультации или в рамках ведения дела, остаются строго конфиденциальными и не подлежат разглашению третьим лицам без вашего согласия.
+      uz: Ha, albatta. Advokatlik siri qonun bilan qoʻriqlanadi — maslahatda yoki ishni yuritish davomida bergan barcha maʼlumotlaringiz qatʼiy maxfiy qoladi va sizning roziligingizsiz uchinchi shaxslarga oshkor etilmaydi.
+      en: Yes, absolutely. Attorney–client privilege is protected by law — everything you share during a consultation or while we handle your case remains strictly confidential and is never disclosed to third parties without your consent.
+  - question:
+      ru: Можно ли получить консультацию удалённо, если я нахожусь в другом городе или стране?
+      uz: Boshqa shahar yoki mamlakatda boʻlsam, masofadan maslahat olsam boʻladimi?
+      en: Can I get a consultation remotely if I’m in another city or country?
+    answer:
+      ru: Да, первичную консультацию и анализ документов можно провести дистанционно — по видеосвязи или телефону, направив материалы в электронном виде. Если требуется очное участие в следственных действиях, переговорах или судебных заседаниях, формат работы обсуждается индивидуально.
+      uz: Ha, dastlabki maslahat va hujjatlar tahlilini masofadan — video aloqa yoki telefon orqali, materiallarni elektron shaklda yuborib oʻtkazish mumkin. Tergov harakatlari, muzokaralar yoki sud majlislarida shaxsan ishtirok etish zarur boʻlsa, ish formati alohida kelishiladi.
+      en: Yes, the initial consultation and document review can be done remotely — by video call or phone, with materials sent electronically. If in-person attendance at investigative actions, negotiations or court hearings is required, the format of work is agreed individually.
+  - question:
+      ru: Помогаете ли вы только бизнесу или также физическим лицам?
+      uz: Faqat biznesga yordam berasizmi yoki jismoniy shaxslarga ham?
+      en: Do you only help businesses, or individuals too?
+    answer:
+      ru: Адвокатское бюро Pravoe Delo работает как с организациями и предпринимателями, так и с частными лицами. Мы сопровождаем экономические, корпоративные, налоговые и административные споры бизнеса, а также защищаем граждан по уголовным делам, имущественным, договорным и иным правовым вопросам.
+      uz: Pravoe Delo advokatlik byurosi tashkilotlar va tadbirkorlar bilan ham, xususiy shaxslar bilan ham ishlaydi. Biznesning iqtisodiy, korporativ, soliq va maʼmuriy nizolarini kuzatib boramiz, shuningdek fuqarolarni jinoyat ishlari, mulkiy, shartnomaviy va boshqa huquqiy masalalar boʻyicha himoya qilamiz.
+      en: Pravoe Delo works with organisations and entrepreneurs as well as with private individuals. We handle economic, corporate, tax and administrative disputes for businesses, and defend individuals in criminal cases and in property, contractual and other legal matters.

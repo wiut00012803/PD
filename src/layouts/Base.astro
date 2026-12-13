@@ -42,7 +42,7 @@ const jsonLd = {
   url: new URL(url(lang, "home"), site).href,
   description: tr(settings.seo.description, lang),
   telephone: phoneDigits,
-  email: settings.email,
+  ...(settings.email ? { email: settings.email } : {}),
   address: { "@type": "PostalAddress", streetAddress: tr(settings.address, lang), addressLocality: "Tashkent", addressCountry: "UZ" },
   areaServed: { "@type": "Country", name: "Uzbekistan" },
   foundingDate: String(settings.founded),

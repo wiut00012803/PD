@@ -10,6 +10,7 @@ export function sectionVisibility(c: SiteContent = getContent()) {
     cases: c.cases.enabled && c.cases.items.length > 0,
     team: c.team.enabled && c.team.members.length > 0,
     reviews: c.reviews.enabled && c.reviews.items.length > 0,
+    tips: c.tips.enabled && c.tips.items.length > 0,
     faq: c.faq.enabled && c.faq.items.length > 0,
     contacts: c.home.contacts.enabled,
   };
@@ -23,6 +24,7 @@ const SECTIONS: { id: SectionId; inHeader: boolean; compactHidden: boolean; foot
   { id: "cases", inHeader: true, compactHidden: false, footer: "sections" },
   { id: "team", inHeader: true, compactHidden: false, footer: "sections" },
   { id: "reviews", inHeader: false, compactHidden: false, footer: "clients" },
+  { id: "tips", inHeader: false, compactHidden: false, footer: "clients" },
   { id: "faq", inHeader: false, compactHidden: false, footer: "sections" },
   { id: "contacts", inHeader: true, compactHidden: false, footer: "clients" },
 ];

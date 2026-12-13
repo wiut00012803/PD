@@ -1,31 +1,25 @@
 siteName: Pravoe Delo
-phone: +998 00 000-00-00
-email: info@pravoedelo.uz
-telegram: pravoedelo_zaglushka
-whatsapp: "998000000000"
+phone: +998 97 410-29-17
+email: ""
+telegram: RuslanGalimov_Legal
+whatsapp: "998974102917"
 formUrl: https://forms.gle/zaglushka
 address:
-  ru: г. Ташкент, ул. Примерная, 1, офис 101
-  uz: Toshkent sh., Namuna koʻchasi, 1-uy, 101-ofis
-  en: 1 Sample St, office 101, Tashkent
+  ru: г. Ташкент, ул. Богишамол, 57Б
+  uz: Toshkent sh., Bogʻishamol koʻchasi, 57B
+  en: 57B Bogishamol St, Tashkent
 hours:
-  ru: Пн–Пт 9:00–19:00, Сб по записи
-  uz: Du–Ju 9:00–19:00, Sh — oldindan yozilib
-  en: Mon–Fri 9:00–19:00, Sat by appointment
-mapQuery: Ташкент, Узбекистан
+  ru: ""
+  uz: ""
+  en: ""
+mapQuery: улица Богишамол, 57Б, Ташкент
 practiceSince: 2008
 founded: 2018
 socials:
   - network: telegram
-    url: https://t.me/pravoedelo_zaglushka
-  - network: instagram
-    url: https://instagram.com/pravoedelo_zaglushka
-  - network: facebook
-    url: https://facebook.com/pravoedelo_zaglushka
-  - network: youtube
-    url: https://youtube.com/@pravoedelo_zaglushka
+    url: https://t.me/RuslanGalimov_Legal
   - network: whatsapp
-    url: https://wa.me/998000000000
+    url: https://wa.me/998974102917
 privacyUrl: ""
 seo:
   title:

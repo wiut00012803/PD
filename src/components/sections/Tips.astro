@@ -1,0 +1,72 @@
+---
+import Icon from "../ui/Icon.astro";
+import SectionTitle from "../ui/SectionTitle.astro";
+import { tr } from "../../lib/i18n.ts";
+import type { Lang } from "../../lib/i18n.ts";
+import { getContent } from "../../lib/content.ts";
+import { sectionVisibility } from "../../lib/nav.ts";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { tips } = getContent();
+---
+
+{
+  sectionVisibility().tips && (
+    <section class="section" id="tips" aria-labelledby="tips-title">
+      <div class="container">
+        <SectionTitle id="tips-title" lang={lang} head={tips} />
+        <ul class="tips">
+          {tips.items.map((t) => (
+            <li class="tip glass card">
+              <span class="icon-box">
+                <Icon name={t.icon} />
+              </span>
+              <div class="tip__text">
+                <h3 class="t-h4">{tr(t.title, lang)}</h3>
+                <p class="t-body-m t-pre c-secondary">{tr(t.text, lang)}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )
+}
+
+<style>
+  .tips {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .tip {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .tip__text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  @media (min-width: 600px) {
+    .tip {
+      padding: 32px;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .tips {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+  }
+</style>

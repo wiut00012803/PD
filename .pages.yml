@@ -30,10 +30,10 @@ content:
           message: Телефон в формате +998 90 123-45-67
       - name: email
         label: Email
+        description: Если пусто — email на сайте не показывается
         type: string
-        required: true
         pattern:
-          regex: ^[^\s@]+@[^\s@]+\.[^\s@]{2,}$
+          regex: ^$|^[^\s@]+@[^\s@]+\.[^\s@]{2,}$
           message: Email в формате name@example.uz
       - name: telegram
         label: Telegram
@@ -81,12 +81,12 @@ content:
               maxlength: 140
       - name: hours
         label: Часы работы
+        description: Если пусто — строка в контактах не показывается
         type: object
         fields:
           - name: ru
             label: RU · Русский
             type: string
-            required: true
             options:
               maxlength: 90
           - name: uz
@@ -1430,6 +1430,26 @@ content:
                 type: text
                 options:
                   maxlength: 320
+          - name: details
+            label: Подробное описание
+            description: Если заполнено — на карточке появится кнопка «Подробнее». Пустая строка начинает новый абзац
+            type: object
+            fields:
+              - name: ru
+                label: RU · Русский
+                type: text
+                options:
+                  maxlength: 4000
+              - name: uz
+                label: UZ · Oʻzbekcha
+                type: text
+                options:
+                  maxlength: 4000
+              - name: en
+                label: EN · English
+                type: text
+                options:
+                  maxlength: 4000
   - name: team
     label: Команда
     type: file
@@ -1699,17 +1719,17 @@ content:
                 type: text
                 required: true
                 options:
-                  maxlength: 420
+                  maxlength: 1000
               - name: uz
                 label: UZ · Oʻzbekcha
                 type: text
                 options:
-                  maxlength: 420
+                  maxlength: 1000
               - name: en
                 label: EN · English
                 type: text
                 options:
-                  maxlength: 420
+                  maxlength: 1000
           - name: name
             label: Имя клиента
             type: object
@@ -1799,6 +1819,191 @@ content:
                     - png
                     - webp
                     - avif
+  - name: tips
+    label: Советы адвоката
+    type: file
+    path: src/content/tips.yaml
+    format: yaml
+    fields:
+      - name: enabled
+        label: Показывать на сайте
+        description: Выключите, чтобы скрыть секцию советов
+        type: boolean
+        default: true
+      - name: overline
+        label: Надзаголовок
+        description: Мелкая строка над заголовком секции
+        type: object
+        fields:
+          - name: ru
+            label: RU · Русский
+            type: string
+            required: true
+            options:
+              maxlength: 40
+          - name: uz
+            label: UZ · Oʻzbekcha
+            type: string
+            options:
+              maxlength: 40
+          - name: en
+            label: EN · English
+            type: string
+            options:
+              maxlength: 40
+      - name: title
+        label: Заголовок
+        type: object
+        fields:
+          - name: ru
+            label: RU · Русский
+            type: string
+            required: true
+            options:
+              maxlength: 70
+          - name: uz
+            label: UZ · Oʻzbekcha
+            type: string
+            options:
+              maxlength: 70
+          - name: en
+            label: EN · English
+            type: string
+            options:
+              maxlength: 70
+      - name: subtitle
+        label: Подзаголовок
+        type: object
+        fields:
+          - name: ru
+            label: RU · Русский
+            type: text
+            options:
+              maxlength: 260
+          - name: uz
+            label: UZ · Oʻzbekcha
+            type: text
+            options:
+              maxlength: 260
+          - name: en
+            label: EN · English
+            type: text
+            options:
+              maxlength: 260
+      - name: items
+        label: Советы
+        type: object
+        list:
+          min: 1
+          max: 12
+          collapsible:
+            collapsed: true
+            summary: "{fields.title.ru}"
+        fields:
+          - name: icon
+            label: Иконка
+            type: select
+            required: true
+            options:
+              values:
+                - name: shield-check
+                  label: Щит с галочкой — защита, уголовные дела
+                - name: scale
+                  label: Весы — суд, гражданские дела
+                - name: gavel
+                  label: Молоток судьи — судебные процессы
+                - name: briefcase
+                  label: Портфель — бизнес
+                - name: receipt
+                  label: Чек — налоги
+                - name: coins
+                  label: Монеты — долги, деньги
+                - name: banknote
+                  label: Купюра — платежи, банки
+                - name: building-2
+                  label: Здание — недвижимость, компании
+                - name: house
+                  label: Дом — жильё, семья
+                - name: key-round
+                  label: Ключ — сделки с жильём
+                - name: landmark
+                  label: Госучреждение — споры с госорганами
+                - name: users
+                  label: Люди — семья, команда
+                - name: heart-handshake
+                  label: Рукопожатие с сердцем — семейные дела
+                - name: baby
+                  label: Ребёнок — дети, алименты
+                - name: handshake
+                  label: Рукопожатие — сделки, медиация
+                - name: hard-hat
+                  label: Каска — трудовые споры
+                - name: car
+                  label: Автомобиль — ДТП
+                - name: globe
+                  label: Глобус — миграция, гражданство
+                - name: scroll-text
+                  label: Свиток — наследство, завещания
+                - name: file-text
+                  label: Документ — заявления, жалобы
+                - name: file-search
+                  label: Лупа над документом — проверка документов
+                - name: lock
+                  label: Замок — конфиденциальность
+                - name: award
+                  label: Медаль — опыт, профессионализм
+                - name: target
+                  label: Мишень — результат
+                - name: clock
+                  label: Часы — сроки
+                - name: message-circle
+                  label: Облако сообщения — связь
+                - name: phone
+                  label: Телефон — звонок
+                - name: shield
+                  label: Щит — безопасность
+                - name: check
+                  label: Галочка
+          - name: title
+            label: Заголовок
+            type: object
+            fields:
+              - name: ru
+                label: RU · Русский
+                type: string
+                required: true
+                options:
+                  maxlength: 80
+              - name: uz
+                label: UZ · Oʻzbekcha
+                type: string
+                options:
+                  maxlength: 80
+              - name: en
+                label: EN · English
+                type: string
+                options:
+                  maxlength: 80
+          - name: text
+            label: Совет
+            type: object
+            fields:
+              - name: ru
+                label: RU · Русский
+                type: text
+                required: true
+                options:
+                  maxlength: 900
+              - name: uz
+                label: UZ · Oʻzbekcha
+                type: text
+                options:
+                  maxlength: 900
+              - name: en
+                label: EN · English
+                type: text
+                options:
+                  maxlength: 900
   - name: faq
     label: FAQ
     type: file
@@ -2879,6 +3084,26 @@ content:
                   maxlength: 20
           - name: reviews
             label: Отзывы
+            type: object
+            fields:
+              - name: ru
+                label: RU · Русский
+                type: string
+                required: true
+                options:
+                  maxlength: 20
+              - name: uz
+                label: UZ · Oʻzbekcha
+                type: string
+                options:
+                  maxlength: 20
+              - name: en
+                label: EN · English
+                type: string
+                options:
+                  maxlength: 20
+          - name: tips
+            label: Советы
             type: object
             fields:
               - name: ru

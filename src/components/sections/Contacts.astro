@@ -17,12 +17,14 @@ interface Props {
 const { lang } = Astro.props;
 const { home, settings, ui } = getContent();
 const links = contactLinks();
-const rows = [
-  { icon: "map-pin", label: tr(ui.labels.address, lang), value: tr(settings.address, lang), href: links.map, external: true },
-  { icon: "phone", label: tr(ui.labels.phone, lang), value: links.phoneDisplay, href: links.phone, external: false },
-  { icon: "mail", label: tr(ui.labels.email, lang), value: settings.email, href: links.email, external: false },
-  { icon: "clock", label: tr(ui.labels.hours, lang), value: tr(settings.hours, lang), href: "", external: false },
-] as const;
+const rows = (
+  [
+    { icon: "map-pin", label: tr(ui.labels.address, lang), value: tr(settings.address, lang), href: links.map, external: true },
+    { icon: "phone", label: tr(ui.labels.phone, lang), value: links.phoneDisplay, href: links.phone, external: false },
+    { icon: "mail", label: tr(ui.labels.email, lang), value: settings.email, href: links.email, external: false },
+    { icon: "clock", label: tr(ui.labels.hours, lang), value: tr(settings.hours, lang), href: "", external: false },
+  ] as const
+).filter((r) => r.value !== "");
 ---
 
 {

@@ -240,12 +240,12 @@ export function createSchemas(ctx: SchemaContext) {
   const settings = z.strictObject({
     siteName: plain("Название фирмы", { max: 40 }),
     phone: plain("Телефон", { pattern: PATTERNS.phone }),
-    email: plain("Email", { pattern: PATTERNS.email }),
+    email: plain("Email", { required: false, pattern: PATTERNS.email, description: "Если пусто — email на сайте не показывается" }),
     telegram: plain("Telegram", { pattern: PATTERNS.telegram, description: "Имя пользователя без @. Кнопки Telegram откроют https://t.me/имя" }),
     whatsapp: plain("WhatsApp", { pattern: PATTERNS.whatsapp, description: "Номер только цифрами. Кнопки WhatsApp откроют чат с этим номером" }),
     formUrl: plain("Ссылка на Google Форму заявки", { pattern: PATTERNS.form, description: "Куда ведут кнопки «Заполнить заявку» и «Записаться на консультацию»" }),
     address: text("Адрес", { max: 140 }),
-    hours: text("Часы работы", { max: 90 }),
+    hours: text("Часы работы", { max: 90, required: false, description: "Если пусто — строка в контактах не показывается" }),
     mapQuery: plain("Адрес для карты", { max: 200, description: "Как найти офис в Google Maps: адрес или название. Карта на сайте покажет эту точку" }),
     practiceSince: pastYear("Год начала адвокатской практики", "Из него считается стаж. В текстах пишите {years} — число лет, {yearsWord} — слово «лет/год/года»"),
     founded: pastYear("Год основания бюро"),
@@ -361,6 +361,7 @@ export function createSchemas(ctx: SchemaContext) {
         title: text("Заголовок", { max: 60 }),
         situation: text("Ситуация", { max: 320, multiline: true }),
         result: text("Результат", { max: 320, multiline: true }),
+        details: text("Подробное описание", { max: 4000, multiline: true, required: false, description: "Если заполнено — на карточке появится кнопка «Подробнее». Пустая строка начинает новый абзац" }),
       }),
       { max: 30, itemLabel: "Кейс", summary: "{fields.title.ru}" },
     ),
@@ -389,7 +390,7 @@ export function createSchemas(ctx: SchemaContext) {
     items: list(
       "Отзывы",
       z.strictObject({
-        text: text("Отзыв", { max: 420, multiline: true }),
+        text: text("Отзыв", { max: 1000, multiline: true }),
         name: text("Имя клиента", { max: 50 }),
         company: text("Должность или компания", { max: 60, required: false }),
       }),
@@ -403,6 +404,16 @@ export function createSchemas(ctx: SchemaContext) {
         { max: 20, itemLabel: "Клиент", summary: "{fields.name}" },
       ),
     }),
+  });
+
+  const tips = z.strictObject({
+    enabled: enabled("секцию советов"),
+    ...sectionHead,
+    items: list(
+      "Советы",
+      z.strictObject({ icon: icon(), title: text("Заголовок", { max: 80 }), text: text("Совет", { max: 900, multiline: true }) }),
+      { min: 1, max: 12, itemLabel: "Совет", summary: "{fields.title.ru}" },
+    ),
   });
 
   const faq = z.strictObject({
@@ -466,6 +477,7 @@ export function createSchemas(ctx: SchemaContext) {
       cases: text("Кейсы", { max: 20 }),
       team: text("Команда", { max: 20 }),
       reviews: text("Отзывы", { max: 20 }),
+      tips: text("Советы", { max: 20 }),
       faq: text("FAQ", { max: 20 }),
       contacts: text("Контакты", { max: 20 }),
       consultation: text("Бесплатная консультация", { max: 40 }),
@@ -510,7 +522,7 @@ export function createSchemas(ctx: SchemaContext) {
     }),
   });
 
-  return { settings, home, services, cases, team, reviews, faq, consultation, ui };
+  return { settings, home, services, cases, team, reviews, tips, faq, consultation, ui };
 }
 
 export type Schemas = ReturnType<typeof createSchemas>;
@@ -524,6 +536,7 @@ export const CONTENT_FILES = {
   cases: { file: "cases.yaml", label: "Кейсы" },
   team: { file: "team.yaml", label: "Команда" },
   reviews: { file: "reviews.yaml", label: "Отзывы" },
+  tips: { file: "tips.yaml", label: "Советы адвоката" },
   faq: { file: "faq.yaml", label: "FAQ" },
   consultation: { file: "consultation.yaml", label: "Страница консультации" },
   ui: { file: "ui.yaml", label: "Подписи интерфейса" },

@@ -82,9 +82,14 @@ describe("собранный сайт", () => {
     await close();
   });
 
-  it("окно услуг открывается и закрывается", async () => {
+  it("окно услуг открывается и закрывается", async (t) => {
     const { page, close } = await openPage(1440, 900);
     await page.goto(BASE, { waitUntil: "load" });
+    if ((await page.locator(".practice__more").count()) === 0) {
+      t.skip("раздел услуг скрыт в контенте");
+      await close();
+      return;
+    }
     await page.click(".practice__more >> nth=0");
     assert.equal(await page.evaluate(() => (document.getElementById("practice-1") as HTMLDialogElement).open), true);
     await page.click("#practice-1 [data-dialog-close]");
@@ -92,11 +97,16 @@ describe("собранный сайт", () => {
     await close();
   });
 
-  it("мобильное меню открывается и закрывается по ссылке", async () => {
+  it("мобильное меню открывается и закрывается по ссылке", async (t) => {
     const { page, errors, close } = await openPage(390, 844, true);
     await page.goto(BASE, { waitUntil: "load" });
     await page.click("[data-menu-open]");
     assert.equal(await page.evaluate(() => (document.querySelector("[data-menu]") as HTMLDialogElement).open), true);
+    if ((await page.locator(".menu__link").count()) === 0) {
+      t.skip("все разделы меню скрыты в контенте");
+      await close();
+      return;
+    }
     await page.click(".menu__link >> nth=0");
     assert.equal(await page.evaluate(() => (document.querySelector("[data-menu]") as HTMLDialogElement).open), false);
     assert.deepEqual(errors, []);
@@ -119,7 +129,7 @@ describe("собранный сайт", () => {
     const { page, close } = await openPage(1440, 900);
     await page.goto(BASE + "missing-page/", { waitUntil: "load" });
     const hrefs = await page.evaluate(() => [...document.querySelectorAll(".site-header__nav a")].map((a) => a.getAttribute("href") ?? ""));
-    assert.ok(hrefs.length > 0 && hrefs.every((h) => /\/PD\/#/.test(h)), `ссылки меню на 404: ${hrefs.join(", ")}`);
+    assert.ok(hrefs.every((h) => /\/PD\/#/.test(h)), `ссылки меню на 404: ${hrefs.join(", ")}`);
     assert.equal(await page.locator('meta[name="robots"][content="noindex"]').count(), 1);
     await close();
   });

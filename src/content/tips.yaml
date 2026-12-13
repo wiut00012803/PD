@@ -1,0 +1,50 @@
+enabled: true
+overline:
+  ru: Советы адвоката
+  uz: Advokat maslahatlari
+  en: Lawyer’s advice
+title:
+  ru: Что важно знать заранее
+  uz: Oldindan bilish muhim boʻlgan narsalar
+  en: What to know in advance
+subtitle:
+  ru: Рекомендации Руслана Галимова из следственной и адвокатской практики.
+  uz: Ruslan Galimovning tergov va advokatlik amaliyotidan tavsiyalari.
+  en: Recommendations from Ruslan Galimov’s experience as an investigator and advocate.
+items:
+  - icon: shield-check
+    title:
+      ru: Если вас вызвали «просто побеседовать»
+      uz: Agar sizni «shunchaki suhbat»ga chaqirishsa
+      en: If you are invited for “just a chat”
+    text:
+      ru: Никогда не ходите на так называемые «неформальные беседы» без адвоката. В моей следственной практике я не раз видел, как человек, пришедший «просто объяснить ситуацию» в статусе свидетеля, через два часа становился подозреваемым из-за неосторожно сказанного слова. Главное правило до приезда защитника — ничего не подписывать, не прочитав, и воспользоваться правом не свидетельствовать против себя и своих близких.
+      uz: Hech qachon advokatsiz «norasmiy suhbat»larga bormang. Tergovchilik amaliyotimda guvoh maqomida «vaziyatni shunchaki tushuntirish» uchun kelgan odam ehtiyotsiz aytilgan bir soʻz tufayli ikki soatdan keyin gumonlanuvchiga aylanganini koʻp marta koʻrganman. Himoyachi yetib kelguniga qadar asosiy qoida — hech narsani oʻqimasdan imzolamang va oʻzingizga hamda yaqinlaringizga qarshi guvohlik bermaslik huquqidan foydalaning.
+      en: Never attend a so-called “informal conversation” without a lawyer. In my years as an investigator I saw many times how someone who came in as a witness “just to explain the situation” became a suspect two hours later because of one careless word. Until your defence lawyer arrives, the main rule is simple — sign nothing you have not read, and use your right not to testify against yourself or your close relatives.
+  - icon: file-text
+    title:
+      ru: При подписании договоров и расписок
+      uz: Shartnoma va tilxatlarni imzolayotganda
+      en: When signing contracts and receipts
+    text:
+      ru: Никогда не подписывайте документы «на доверии», даже если ваш партнёр — лучший друг или родственник. В 90% корпоративных и гражданских споров, которые я веду с 2008 года, конфликт начинался со слов «Мы же свои люди, зачем лишние бумаги?». Прописывайте в договоре конкретные сроки, ответственность за просрочку и порядок расторжения. Бумага не портит дружбу — она страхует от недопонимания.
+      uz: Hamkoringiz eng yaqin doʻstingiz yoki qarindoshingiz boʻlsa ham, hujjatlarni «ishonib» imzolamang. 2008-yildan beri yuritayotgan korporativ va fuqarolik nizolarimning 90 foizida mojaro «Oʻzimizniki-ku, ortiqcha qogʻozlar nimaga?» degan gaplardan boshlangan. Shartnomada aniq muddatlar, kechiktirish uchun javobgarlik va bekor qilish tartibini yozib qoʻying. Qogʻoz doʻstlikni buzmaydi — u tushunmovchilikdan sugʻurtalaydi.
+      en: Never sign documents “on trust”, even if your partner is your best friend or a relative. In 90% of the corporate and civil disputes I have handled since 2008, the conflict began with the words “We’re practically family, why bother with paperwork?” Set out specific deadlines, liability for delays and the termination procedure in the contract. Paperwork doesn’t spoil a friendship — it protects it from misunderstandings.
+  - icon: file-search
+    title:
+      ru: Если в отношении вас или вашей компании начата проверка
+      uz: Agar sizga yoki kompaniyangizga nisbatan tekshiruv boshlangan boʻlsa
+      en: If you or your company are being inspected
+    text:
+      ru: Сохраняйте спокойствие и фиксируйте каждый шаг проверяющих. Любое требование о предоставлении документов должно быть официальным, с указанием правового основания. Не отдавайте оригиналы бухгалтерских документов без подробной описи и копии протокола выемки. Нарушение процедуры со стороны проверяющих органов — ваш главный козырь при обжаловании их действий в суде.
+      uz: Xotirjamlikni saqlang va tekshiruvchilarning har bir qadamini qayd eting. Hujjatlarni taqdim etish haqidagi har qanday talab rasmiy boʻlishi va unda huquqiy asos koʻrsatilishi kerak. Buxgalteriya hujjatlarining asl nusxalarini batafsil roʻyxat tuzmasdan va olib qoʻyish bayonnomasining nusxasini olmasdan bermang. Tekshiruvchi organlarning tartibni buzishi — ularning harakatlari ustidan sudga shikoyat qilishda asosiy dalilingiz.
+      en: Stay calm and record every step the inspectors take. Any request for documents must be official and state its legal basis. Do not hand over original accounting records without a detailed inventory and a copy of the seizure record. Procedural violations by the inspecting authorities are your strongest argument when you challenge their actions in court.
+  - icon: scale
+    title:
+      ru: При выборе адвоката для сложного дела
+      uz: Murakkab ish uchun advokat tanlayotganda
+      en: When choosing a lawyer for a complex case
+    text:
+      ru: Не ищите адвоката, который обещает «100% гарантию победы» или «решение вопроса через связи», — это прямой признак непрофессионализма или мошенничества. Настоящий защитник честно оценивает риски, называет как сильные, так и уязвимые стороны вашей позиции и предлагает пошаговую правовую стратегию. Выбирайте специалиста, который знает процесс изнутри и умеет работать с доказательствами.
+      uz: Sizga «100% gʻalaba kafolati» yoki «masalani tanish-bilish orqali hal qilish»ni vaʼda qiladigan advokatni qidirmang — bu noprofessionallik yoki firibgarlikning aniq belgisi. Haqiqiy himoyachi xatarlarni halol baholaydi, pozitsiyangizning kuchli va zaif tomonlarini ochiq aytadi hamda bosqichma-bosqich huquqiy strategiya taklif qiladi. Jarayonni ichidan biladigan va dalillar bilan ishlay oladigan mutaxassisni tanlang.
+      en: Avoid any lawyer who promises a “100% guarantee of winning” or to “settle the matter through connections” — that is a clear sign of unprofessionalism or fraud. A real defence lawyer assesses the risks honestly, names both the strong and the weak points of your position and offers a step-by-step legal strategy. Choose someone who knows the process from the inside and knows how to work with evidence.

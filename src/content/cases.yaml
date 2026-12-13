@@ -8,72 +8,83 @@ title:
   uz: Vaʼdalar emas, natijalar
   en: Results, not promises
 subtitle:
-  ru: Реальные истории без имён клиентов — с конкретными суммами и итогами.
-  uz: Mijozlar ismlarisiz haqiqiy voqealar — aniq summalar va natijalar bilan.
-  en: Real stories without client names — with specific amounts and outcomes.
+  ru: Реальные истории из практики — без имён клиентов.
+  uz: Amaliyotdan haqiqiy voqealar — mijozlar ismlarisiz.
+  en: Real stories from our practice — without client names.
 visible: 4
 items:
-  - category:
-      ru: Административное право
-      uz: Maʼmuriy huquq
-      en: Administrative law
-    title:
-      ru: Штраф $50 000 отменён
-      uz: $50 000 jarima bekor qilindi
-      en: $50,000 fine overturned
-    situation:
-      ru: Компании выписали штраф $50 000 за нарушение валютного законодательства по итогам проверки.
-      uz: Tekshiruv natijasida kompaniyaga valyuta qonunchiligini buzgani uchun $50 000 jarima solindi.
-      en: After an inspection, a company was fined $50,000 for breaching currency regulations.
-    result:
-      ru: Доказали процессуальные нарушения при проверке. Суд признал постановление незаконным, штраф отменён полностью.
-      uz: Tekshiruvdagi protsessual qoidabuzarliklarni isbotladik. Sud qarorni noqonuniy deb topdi, jarima toʻliq bekor qilindi.
-      en: We proved procedural violations during the inspection. The court ruled the decision unlawful and cancelled the fine in full.
-  - category:
-      ru: Гражданское право
-      uz: Fuqarolik huquqi
-      en: Civil law
-    title:
-      ru: Возвращено 380 млн сум
-      uz: 380 mln soʻm qaytarildi
-      en: UZS 380 million recovered
-    situation:
-      ru: Поставщик получил предоплату и полгода не исполнял договор, ссылаясь на форс-мажор.
-      uz: Yetkazib beruvchi oldindan toʻlovni olib, fors-major deb olti oy shartnomani bajarmadi.
-      en: A supplier took a prepayment and failed to deliver for six months, citing force majeure.
-    result:
-      ru: Собрали доказательства, что форс-мажора не было. Суд взыскал долг, неустойку и судебные расходы.
-      uz: Fors-major boʻlmaganini isbotlovchi dalillar toʻpladik. Sud qarz, penya va sud xarajatlarini undirdi.
-      en: We gathered evidence that there was no force majeure. The court awarded the debt, penalties and legal costs.
-  - category:
-      ru: Семейное право
-      uz: Oila huquqi
-      en: Family law
-    title:
-      ru: Дети остались с матерью
-      uz: Bolalar onasi bilan qoldi
-      en: Children stayed with their mother
-    situation:
-      ru: Отец пытался через суд определить место жительства детей с ним и запретить выезд за границу.
-      uz: Ota sud orqali bolalarning yashash joyini oʻzi bilan belgilash va chet elga chiqishni taqiqlashga urindi.
-      en: A father went to court to have the children live with him and to ban them from travelling abroad.
-    result:
-      ru: Подготовили заключения специалистов и свидетелей. Суд оставил детей с матерью, выезд разрешён.
-      uz: Mutaxassislar xulosalari va guvohlarni tayyorladik. Sud bolalarni onasi bilan qoldirdi, chet elga chiqishga ruxsat berildi.
-      en: We prepared expert opinions and witnesses. The court let the children stay with their mother and allowed travel.
   - category:
       ru: Уголовное право
       uz: Jinoyat huquqi
       en: Criminal law
     title:
-      ru: Дело прекращено на следствии
-      uz: Ish tergov bosqichida tugatildi
-      en: Case dropped at the investigation stage
+      ru: Защита по делу об «опасной» продукции
+      uz: «Xavfli» mahsulot ishi boʻyicha himoya
+      en: Defence in a “dangerous products” case
     situation:
-      ru: Директору предъявили обвинение в растрате средств предприятия.
-      uz: Direktorga korxona mablagʻlarini oʻzlashtirishda ayb qoʻyildi.
-      en: A company director was charged with embezzling company funds.
+      ru: Бывшему руководителю компании вменяли оборот «опасных» напитков, нарушение требований маркировки, налоговые и складские претензии за 2023–2025 годы — в том числе за период, когда он уже не руководил компанией.
+      uz: Kompaniyaning sobiq rahbariga «xavfli» ichimliklar muomalasi, markirovka talablarini buzish, 2023–2025-yillar uchun soliq va ombor daʼvolari ayblangan — shu jumladan u kompaniyaga rahbarlik qilmagan davr uchun ham.
+      en: A former company director was accused of trading in “dangerous” drinks, breaching labelling rules, and of tax and warehouse violations for 2023–2025 — including the period after he had left the company.
     result:
-      ru: Финансовая экспертиза подтвердила законность операций. Уголовное дело прекращено за отсутствием состава.
-      uz: Moliyaviy ekspertiza operatsiyalar qonuniyligini tasdiqladi. Jinoyat ishi tarkib yoʻqligi sababli tugatildi.
-      en: A financial audit confirmed the transactions were lawful. The case was dropped for lack of a crime.
+      ru: Защита разграничила ответственность по времени и доказала, что лаборатория не проверяла напитки на кофеин. Это позволило отделить клиента от нарушений после его ухода и оспорить выводы об «опасности» продукции.
+      uz: Himoya javobgarlikni vaqt boʻyicha chegaraladi va laboratoriya ichimliklarni kofeinga tekshirmaganini isbotladi. Bu mijozni u ketganidan keyingi qoidabuzarliklardan ajratish va mahsulotning «xavfliligi» haqidagi xulosalarni nizolashish imkonini berdi.
+      en: The defence drew a clear line in time and proved the laboratory had never tested the drinks for caffeine. This separated the client from violations after his departure and allowed us to challenge the claims that the products were “dangerous”.
+    details:
+      ru: |-
+        Клиенту, руководившему компанией с 04.01.2023 по 30.04.2024, вменялись эпизоды, связанные с оборотом прохладительных, энергетических и алкогольных напитков, нарушением требований безопасности и маркировки, а также налоговыми и складскими претензиями по ряду юридических лиц. Обвинение опиралось на доводы об истечении сроков годности части продукции и содержании кофеина в энергетических напитках. В материалах фигурировали акты налогового аудита, судебно-экономическая экспертиза и данные о проверках складов.
+
+        В фабуле дела объединялись операции за 2023–2025 годы и деятельность нескольких компаний и должностных лиц, включая складской учёт и операции, происходившие уже после завершения полномочий клиента.
+
+        Как сработала защита:
+
+        — Установлены точные границы ответственности по времени. Защита опиралась на кадровые и корпоративные данные о том, что клиент возглавлял компанию до 30.04.2024, после чего руководство перешло к другим лицам, а значительная часть налоговых начислений, штрафов за II квартал 2025 года и складских эпизодов относится к более поздним периодам.
+
+        — Выявлено отсутствие химического анализа на кофеин. При допросе представителей Управления СЭО и ОЗ Кашкадарьинской области было зафиксировано, что лаборатория не проводила исследования на кофеин из-за отсутствия аккредитации и технической возможности, а заключение выдавалось в рамках других исследований (бактериология, радиология, паразитология).
+
+        — Подготовлена линия допросов в суде: целевые вопросы к представителям СЭС и налоговым инспекторам о методике расчётов, периодах возникновения обязательств, отсутствии химических доказательств опасности и обоснованности оценки.
+
+        Ключевой результат: защита выстроила аргументированную позицию, позволяющую отделить клиента от финансовых, складских и маркировочных нарушений, возникших после 30.04.2024, и оспорить допустимость голословных выводов об «опасности» продукции при отсутствии прямых лабораторных исследований её состава.
+      uz: |-
+        2023-yil 4-yanvardan 2024-yil 30-aprelgacha kompaniyaga rahbarlik qilgan mijozga salqin, energetik va alkogolli ichimliklar muomalasi, xavfsizlik va markirovka talablarini buzish, shuningdek bir qator yuridik shaxslar boʻyicha soliq va ombor daʼvolari bilan bogʻliq epizodlar ayblangan. Ayblov mahsulotning bir qismi yaroqlilik muddati oʻtgani va energetik ichimliklarda kofein borligi haqidagi dalillarga tayangan. Ish materiallarida soliq auditi dalolatnomalari, sud-iqtisodiy ekspertiza va omborlar tekshiruvi maʼlumotlari bor edi.
+
+        Ish fabulasida 2023–2025-yillardagi operatsiyalar, bir nechta kompaniya va mansabdor shaxslarning faoliyati, jumladan mijozning vakolatlari tugaganidan keyin amalga oshirilgan ombor hisobi va operatsiyalar birlashtirilgan edi.
+
+        Himoya qanday ishladi:
+
+        — Javobgarlikning aniq vaqt chegaralari belgilandi. Himoya mijoz kompaniyaga 2024-yil 30-aprelgacha rahbarlik qilgani, shundan soʻng rahbarlik boshqa shaxslarga oʻtgani haqidagi kadrlar va korporativ maʼlumotlarga tayandi; soliq hisob-kitoblari, 2025-yil II choragi uchun jarimalar va ombor epizodlarining katta qismi esa keyingi davrlarga tegishli.
+
+        — Kofeinga kimyoviy tahlil oʻtkazilmagani aniqlandi. Qashqadaryo viloyati SEO va JSB boshqarmasi vakillari soʻroq qilinganda laboratoriya akkreditatsiya va texnik imkoniyat yoʻqligi sababli kofeinga tadqiqot oʻtkazmagani, xulosa esa boshqa tadqiqotlar (bakteriologiya, radiologiya, parazitologiya) doirasida berilgani qayd etildi.
+
+        — Sudda soʻroq qilish yoʻnalishi tayyorlandi: SES vakillari va soliq inspektorlariga hisob-kitob uslubi, majburiyatlar yuzaga kelgan davrlar, xavflilikning kimyoviy dalillari yoʻqligi va baholashning asoslanganligi haqida maqsadli savollar.
+
+        Asosiy natija: himoya mijozni 2024-yil 30-apreldan keyin yuzaga kelgan moliyaviy, ombor va markirovka qoidabuzarliklaridan ajratish hamda mahsulot tarkibi bevosita laboratoriyada tekshirilmagan holda uning «xavfliligi» haqidagi asossiz xulosalarni nizolashish imkonini beruvchi asosli pozitsiyani shakllantirdi.
+      en: |-
+        The client, who headed the company from 4 January 2023 to 30 April 2024, was charged with offences related to the sale of soft, energy and alcoholic drinks, breaches of safety and labelling requirements, and tax and warehouse claims involving several legal entities. The prosecution relied on arguments that part of the products had passed their expiry date and that the energy drinks contained caffeine. The case file included tax audit reports, a forensic economic examination and warehouse inspection data.
+
+        The charges lumped together transactions from 2023–2025 and the activities of several companies and officials, including warehouse accounting and transactions that took place after the client’s term had ended.
+
+        How the defence worked:
+
+        — Precise time limits of liability were established. The defence relied on HR and corporate records showing that the client headed the company until 30 April 2024, after which management passed to other people, while a large share of the tax assessments, the fines for Q2 2025 and the warehouse episodes relate to later periods.
+
+        — The absence of a chemical caffeine test was exposed. Questioning of officials from the Kashkadarya regional sanitary and epidemiological service established that the laboratory had not tested for caffeine because it lacked accreditation and technical capacity, and that its conclusion was based on other tests (bacteriology, radiology, parasitology).
+
+        — A line of questioning was prepared for court: targeted questions to the sanitary service officials and tax inspectors on the calculation methods, the periods when the obligations arose, the lack of chemical evidence of danger and the validity of the assessment.
+
+        Key result: the defence built a well-argued position that separates the client from the financial, warehouse and labelling violations that arose after 30 April 2024, and challenges the admissibility of unfounded claims that the products were “dangerous” without any direct laboratory analysis of their composition.
+  - category:
+      ru: Семейное право
+      uz: Oila huquqi
+      en: Family law
+    title:
+      ru: Отец скрывал доходы — алименты увеличены
+      uz: Ota daromadini yashirgan — aliment oshirildi
+      en: Hidden income exposed — child support increased
+    situation:
+      ru: Бывший супруг платил алименты с минимальной официальной зарплаты.
+      uz: Sobiq turmush oʻrtogʻi alimentni eng kam rasmiy maoshdan toʻlab kelgan.
+      en: The client’s ex-husband was paying child support based on a minimal official salary.
+    result:
+      ru: Мы запросили сведения о его бизнесе, имуществе и зарубежных поступлениях и доказали реальный доход — алименты увеличены.
+      uz: Uning biznesi, mol-mulki va xorijdan tushumlari haqida maʼlumotlar soʻrab oldik va haqiqiy daromadini isbotladik — aliment miqdori oshirildi.
+      en: We requested information about his business, property and income from abroad and proved his real earnings — the child support was increased.
