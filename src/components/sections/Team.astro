@@ -91,6 +91,11 @@ const withDialog = solo ? [] : members.filter((m) => m.full.length > 0);
     background: var(--color-bg-muted);
   }
 
+  .lawyer__photo :global(picture) {
+    display: block;
+    height: 100%;
+  }
+
   .lawyer__photo :global(img) {
     width: 100%;
     height: 100%;
