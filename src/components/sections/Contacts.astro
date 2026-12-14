@@ -9,6 +9,7 @@ import { getContent } from "../../lib/content.ts";
 import { contactLinks } from "../../lib/links.ts";
 import { externalLink } from "../../lib/html.ts";
 import { sectionVisibility } from "../../lib/nav.ts";
+import type { MapService } from "../../content/schema.ts";
 
 interface Props {
   lang: Lang;
@@ -25,6 +26,12 @@ const rows = (
     { icon: "clock", label: tr(ui.labels.hours, lang), value: tr(settings.hours, lang), href: "", external: false },
   ] as const
 ).filter((r) => r.value !== "");
+
+const MAP_NAMES: Record<MapService, Record<Lang, string>> = {
+  yandex: { ru: "Яндекс Карты", uz: "Yandex Maps", en: "Yandex Maps" },
+  "2gis": { ru: "2ГИС", uz: "2GIS", en: "2GIS" },
+  google: { ru: "Google Maps", uz: "Google Maps", en: "Google Maps" },
+};
 ---
 
 {
@@ -48,6 +55,15 @@ const rows = (
                       </a>
                     ) : (
                       <span class="t-label contacts__value">{r.value}</span>
+                    )}
+                    {r.icon === "map-pin" && settings.mapLinks.length > 0 && (
+                      <span class="t-body-s contacts__maps">
+                        {settings.mapLinks.map((m) => (
+                          <a class="contacts__map-link" href={m.url} {...externalLink(true)}>
+                            {MAP_NAMES[m.service][lang]}
+                          </a>
+                        ))}
+                      </span>
                     )}
                   </span>
                 </li>
@@ -100,6 +116,24 @@ const rows = (
     flex-direction: column;
     gap: 2px;
     min-width: 0;
+  }
+
+  .contacts__maps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    margin-top: 4px;
+  }
+
+  .contacts__map-link {
+    color: var(--color-text-accent);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+    text-underline-offset: 3px;
+  }
+
+  .contacts__map-link:hover {
+    text-decoration-color: currentColor;
   }
 
   a.contacts__value:hover {

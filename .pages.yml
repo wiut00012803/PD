@@ -106,6 +106,35 @@ content:
         required: true
         options:
           maxlength: 200
+      - name: mapLinks
+        label: Офис на картах
+        description: Кнопки «Открыть в Яндекс Картах / 2ГИС / Google Maps» под контактами. Ссылку берите через «Поделиться» в приложении карт
+        type: object
+        list:
+          max: 3
+          collapsible:
+            collapsed: true
+            summary: "{fields.service}"
+        fields:
+          - name: service
+            label: Сервис
+            type: select
+            required: true
+            options:
+              values:
+                - name: yandex
+                  label: Яндекс Карты
+                - name: 2gis
+                  label: 2ГИС
+                - name: google
+                  label: Google Maps
+          - name: url
+            label: Ссылка
+            type: string
+            required: true
+            pattern:
+              regex: ^https:\/\/[^\s<>"]+\.[^\s<>"]+$
+              message: Полная ссылка, начинается с https://
       - name: practiceSince
         label: Год начала адвокатской практики
         description: Из него считается стаж. В текстах пишите {years} — число лет, {yearsWord} — слово «лет/год/года»
@@ -147,6 +176,8 @@ content:
                   label: Facebook
                 - name: youtube
                   label: YouTube
+                - name: linkedin
+                  label: LinkedIn
                 - name: x
                   label: X (Twitter)
                 - name: tiktok

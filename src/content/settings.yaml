@@ -1,6 +1,6 @@
 siteName: Pravoe Delo
 phone: +998 97 410-29-17
-email: ""
+email: pravoedelolaw@gmail.com
 telegram: RuslanGalimov_Legal
 whatsapp: "998974102917"
 formUrl: https://forms.gle/zaglushka
@@ -9,10 +9,17 @@ address:
   uz: Toshkent sh., Bogʻishamol koʻchasi, 57B
   en: 57B Bogishamol St, Tashkent
 hours:
-  ru: ""
-  uz: ""
-  en: ""
+  ru: 09:00–18:30
+  uz: 09:00–18:30
+  en: 09:00–18:30
 mapQuery: улица Богишамол, 57Б, Ташкент
+mapLinks:
+  - service: yandex
+    url: https://yandex.uz/maps/-/CXcoB83h
+  - service: 2gis
+    url: https://go.2gis.com/5wwLp
+  - service: google
+    url: https://maps.app.goo.gl/yDh4myPXHS87FacH8
 practiceSince: 2008
 founded: 2018
 socials:
@@ -20,6 +27,14 @@ socials:
     url: https://t.me/RuslanGalimov_Legal
   - network: whatsapp
     url: https://wa.me/998974102917
+  - network: instagram
+    url: https://www.instagram.com/pravoedelo_law/
+  - network: facebook
+    url: https://www.facebook.com/profile.php?id=61596485377644
+  - network: youtube
+    url: https://www.youtube.com/@pravoedelo_law
+  - network: linkedin
+    url: https://www.linkedin.com/in/galimov-ruslan-71830b450/
 privacyUrl: ""
 seo:
   title:

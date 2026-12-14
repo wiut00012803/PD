@@ -57,10 +57,18 @@ export const SOCIALS = {
   instagram: "Instagram",
   facebook: "Facebook",
   youtube: "YouTube",
+  linkedin: "LinkedIn",
   x: "X (Twitter)",
   tiktok: "TikTok",
 } as const satisfies Partial<Record<SocialIconName, string>>;
 export type SocialName = keyof typeof SOCIALS;
+
+export const MAP_SERVICES = {
+  yandex: "Яндекс Карты",
+  "2gis": "2ГИС",
+  google: "Google Maps",
+} as const;
+export type MapService = keyof typeof MAP_SERVICES;
 
 export const IMAGE_EXTENSIONS = ["jpg", "jpeg", "png", "webp", "avif"] as const;
 export const UPLOADS_PREFIX = "uploads/";
@@ -247,6 +255,11 @@ export function createSchemas(ctx: SchemaContext) {
     address: text("Адрес", { max: 140 }),
     hours: text("Часы работы", { max: 90, required: false, description: "Если пусто — строка в контактах не показывается" }),
     mapQuery: plain("Адрес для карты", { max: 200, description: "Как найти офис в Google Maps: адрес или название. Карта на сайте покажет эту точку" }),
+    mapLinks: list(
+      "Офис на картах",
+      z.strictObject({ service: choice("Сервис", MAP_SERVICES), url: plain("Ссылка", { pattern: PATTERNS.url }) }),
+      { max: 3, itemLabel: "Карта", summary: "{fields.service}", description: "Кнопки «Открыть в Яндекс Картах / 2ГИС / Google Maps» под контактами. Ссылку берите через «Поделиться» в приложении карт" },
+    ),
     practiceSince: pastYear("Год начала адвокатской практики", "Из него считается стаж. В текстах пишите {years} — число лет, {yearsWord} — слово «лет/год/года»"),
     founded: pastYear("Год основания бюро"),
     socials: list(

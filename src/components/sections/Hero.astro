@@ -89,6 +89,10 @@ const { hero, stats } = getContent().home;
     display: none;
   }
 
+  .stat:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   @media (min-width: 600px) {
     .hero {
       padding-top: calc(var(--header-top) + var(--header-h) + 112px);
@@ -126,6 +130,10 @@ const { hero, stats } = getContent().home;
   @media (min-width: 900px) {
     .hero__stats {
       grid-template-columns: repeat(min(var(--count), 4), minmax(0, 1fr));
+    }
+
+    .stat:last-child:nth-child(odd) {
+      grid-column: auto;
     }
   }
 </style>

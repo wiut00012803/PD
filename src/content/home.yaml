@@ -47,18 +47,6 @@ stats:
         uz: ""
         en: ""
     - value:
-        ru: 94%
-        uz: 94%
-        en: 94%
-      caption:
-        ru: решений в пользу клиента
-        uz: mijoz foydasiga qarorlar
-        en: rulings in the client’s favour
-      captionShort:
-        ru: в пользу клиента
-        uz: mijoz foydasiga
-        en: in the client’s favour
-    - value:
         ru: 24 ч
         uz: 24 soat
         en: 24 h
@@ -144,9 +132,9 @@ advantages:
         uz: Natija
         en: Results
       text:
-        ru: Честно оцениваем шансы до начала работы. 94% дел завершаются в пользу клиента.
-        uz: Ish boshlanishidan oldin imkoniyatlarni halol baholaymiz. Ishlarning 94% mijoz foydasiga yakunlanadi.
-        en: We assess your chances honestly before we start. 94% of our cases end in the client’s favour.
+        ru: "Честно оцениваем шансы до начала работы: называем сильные и слабые стороны позиции и не обещаем того, что нельзя гарантировать."
+        uz: "Ish boshlanishidan oldin imkoniyatlarni halol baholaymiz: pozitsiyaning kuchli va zaif tomonlarini aytamiz, kafolatlab boʻlmaydigan narsani vaʼda qilmaymiz."
+        en: "We assess your chances honestly before we start: we name the strengths and weaknesses of your position and never promise what cannot be guaranteed."
 consult:
   enabled: true
   badge:
