@@ -9,9 +9,9 @@ address:
   uz: Toshkent sh., Bogʻishamol koʻchasi, 57B
   en: 57B Bogishamol St, Tashkent
 hours:
-  ru: 09:00–18:30
-  uz: 09:00–18:30
-  en: 09:00–18:30
+  ru: Пн–Пт, 09:00–18:30
+  uz: Du–Ju, 09:00–18:30
+  en: Mon–Fri, 09:00–18:30
 mapQuery: улица Богишамол, 57Б, Ташкент
 mapLinks:
   - service: yandex
